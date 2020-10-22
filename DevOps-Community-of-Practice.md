@@ -16,4 +16,10 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 * June 2020: 
 *
 
+**Join**
+Please join us on the DevOps public slack channel (#devops-public).  You can join here: https://chat.18f.gov/
 
+We also have two listservs available, one for Federal Employees, and one for all individuals:
+
+* To join our federal government employee only Listserv, send an email from your official government email to: devops-today-subscribe-request@listserv.gsa.gov
+* To join our public Listserv, perfect for federal employees, contractors, vendors, and academia to participate in the conversation, send an email to: devops-public-subscribe-request@listserv.gsa.gov
