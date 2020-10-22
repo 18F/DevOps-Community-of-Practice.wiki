@@ -13,7 +13,7 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 * [September 2020: A fresh start with DevOps - Maybe](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/A-fresh-start-with-DevOps----Maybe)
 * [August 2020: The Continuous DevOps Dilemma with Andrew Clay Shafer](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/The-Continuous-DevOps-Dilemma-with-Andrew-Clay-Shafer)
 * [June 2020: Air Force COOL and 18F: Partnership and Flight Operations Software Agile Lessons Learned](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/Air-Force-COOL-and-18F:-Partnership-and-Flight-Operations-Software-Agile-Lessons-Learned)
-* [May 2020: DEVOPS Lessons Learned from the Air Force’s Early Cloud Journey]()
+* [May 2020: DEVOPS Lessons Learned from the Air Force’s Early Cloud Journey](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Lessons-Learned-from-the-Air-Force%E2%80%99s-Early-Cloud-Journey)
 * [April 2020: The Hero’s Journey for Re Skilling Talent (And Other Digital Adventures)](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/The-Hero%E2%80%99s-Journey-for-Re-Skilling-Talent-(And-Other-Digital-Adventures))
 
 **Join**
