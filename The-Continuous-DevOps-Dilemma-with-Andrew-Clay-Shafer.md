@@ -2,6 +2,8 @@
 
 Change is inevitable, but changing deliberately is the key to making the most of our circumstances.
 
+**[Video of event](https://www.youtube.com/watch?v=ZT2vH1BgRGM&feature=emb_logo)**
+
 Getting different outcomes requires different behaviors. Changing entrenched behaviors is particularly difficult for organizations because multiple groups need to coordinate change simultaneously in the face of uncertainty, skepticism and even mistrust. What can organizations do to bring more clarity to the hard work of aligning individual interests with the collective interest? And can that work be the foundation for adapting to the needs of the future, not simply setting new standards for today?
 
 **Speaker**
