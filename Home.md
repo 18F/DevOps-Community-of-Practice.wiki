@@ -6,6 +6,14 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 
 **DevOps** is the practice of operations and development staff participating together in the entire service lifecycle operate rapidly changing resilient systems at scale.
 
+**Upcoming Meetings**
+* Please check back soon for upcoming meetings
 
+**Past Meetings**
+* September 2020: A fresh start with DevOps - Maybe
+* August 2020: 
+* July 2020:
+* June 2020: 
+*
 
 
