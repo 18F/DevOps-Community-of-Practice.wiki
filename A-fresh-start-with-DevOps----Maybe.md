@@ -2,7 +2,7 @@
 
 When you define ‘legacy’ as applications or systems which are less than five years old, adopting a DevOps way of working should offer an organization a fresh start. However, beginning with a blank slate does not mean that integrating the philosophy is without challenges.
 
-**[Video of event]9https://www.youtube.com/watch?v=G0mESPK2RzU&feature=emb_logo)
+**[Video of event](https://www.youtube.com/watch?v=G0mESPK2RzU&feature=emb_logo)
 
 No Legacy DevOps is the telling of the tale of the DevOps team at the Smithsonian’s National Museum of African American History and Culture (NMAAHC) and the sharing of the challenges encountered, mistakes made, and the resulting strategy captured from the valuable lessons learned and learning.
 
