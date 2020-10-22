@@ -10,7 +10,7 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 * Please check back soon for upcoming meetings
 
 **Past Meetings**
-* September 2020: A fresh start with DevOps - Maybe
+* September 2020: A fresh start with DevOps - Maybe https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/A-fresh-start-with-DevOps---Maybe-(September-2020)
 * August 2020: 
 * July 2020:
 * June 2020: 
