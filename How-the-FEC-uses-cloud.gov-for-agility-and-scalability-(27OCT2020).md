@@ -9,6 +9,7 @@ The FEC is an independent regulatory agency created in 1974 that administers and
 Laura Beaufort is the Technical Lead at the Federal Election Commission, where she works to increase transparency in campaign finance. At the FEC, she led the initiative to add the fec.gov’s code to code.gov and campaign finance API to data.gov. Her interests include application security, performance improvement, and fixing bugs. She also actively participates in the open source community, having contributed to several open source projects.
 
 **Join via Zoom:**
+
 Join ZoomGov Meeting
 https://gsa.zoomgov.com/j/1604494284?pwd=NDFVRkZOWUtlSlZ6L091WDUrMEd5QT09
 
