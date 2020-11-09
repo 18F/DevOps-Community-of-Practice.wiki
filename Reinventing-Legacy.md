@@ -36,6 +36,6 @@ Meeting ID: 161 317 1157
 Passcode: 498712
 
 **CC**
-
+https://www.captionedtext.com/client/event.aspx?EventID=4635505&CustomerID=321
 
 [DevOps Community homepage](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Community-of-Practice)
