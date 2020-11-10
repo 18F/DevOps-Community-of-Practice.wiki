@@ -2,7 +2,7 @@
 
 Building scalable cloud architecture to support public interest in campaign finance data
 
-[Video link] (https://www.youtube.com/watch?v=b-1Wy6hBA4A)
+[Video link](https://www.youtube.com/watch?v=b-1Wy6hBA4A)
 
 The FEC is an independent regulatory agency created in 1974 that administers and enforces federal campaign finance law. In recent years, the volume of data that the FEC has collected, managed, and published has scaled exponentially. Requests for campaign finance data have grown from around 500,000 in 1980 to over 500 Million by the end of 2020. Since 2004, these data transactions have grown thirtyfold, and are projected to continue to grow into the future. Storing this data efficiently and making it searchable by the public have become significant challenges from both a technical and a user-centric design perspective. The FEC partnered with 18F to redesign its flagship web platform, FEC.gov and updated the technical infrastructure to use cloud.gov to support software delivery and make managing the quickly growing volume of data easier and more efficient.
 
