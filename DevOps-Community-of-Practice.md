@@ -7,7 +7,7 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 **DevOps** is the practice of operations and development staff participating together in the entire service lifecycle operate rapidly changing resilient systems at scale.
 
 **Upcoming Meetings**
-* More to follow, soon!  
+* [17 November 2020: Waldo Jaquith: Everything works better with DevOps](https://github.com/18F/DevOps-Community-of-Practice/wiki/Everything-Works-Better-with-DevOps)
 
 **Past Meetings**
 * [10 November 2020: Reinventing legacy](https://github.com/18F/DevOps-Community-of-Practice/wiki/Reinventing-Legacy)
