@@ -2,6 +2,8 @@
 
 How to improve your odds of successfully modernizing systems by evolving them strategically
 
+[Video of event](https://www.youtube.com/watch?v=KFB5h0aeV18)
+
 Federal IT work has some of the oldest continuously used computer systems in the world and more modernization failures than success stories. Those failures have many contributing factors, but a big part of what dooms them are the attempts to reproduce the system exactly as it is rather than rethinking the way it would be built today and organizing modernization around closing that delta. This talk will examine various approaches to thinking about systems and redesigning legacy structures.
 
 **Speaker**
