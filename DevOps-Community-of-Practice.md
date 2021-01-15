@@ -8,6 +8,8 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 
 **Upcoming Meetings**
 * [26 January 2021: Establishing the Agile DevSecOps Culture - An Agile approach](https://github.com/18F/DevOps-Community-of-Practice/wiki/January-2021:-Establishing-the-Agile-DevSecOps-Culture---An-Agile-approach)
+* [February]
+* [March]
 
 **Past Meetings**
 * [17 November 2020: Waldo Jaquith: Everything works better with DevOps](https://github.com/18F/DevOps-Community-of-Practice/wiki/Everything-Works-Better-with-DevOps)
