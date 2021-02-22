@@ -18,6 +18,35 @@ Blade’s work and thoughts have been featured in top publications including The
 
 Join ZoomGov Meeting: 
 
+Join ZoomGov Meeting
+https://gsa.zoomgov.com/j/1604494284?pwd=NDFVRkZOWUtlSlZ6L091WDUrMEd5QT09
+
+Meeting ID: 160 449 4284
+Passcode: 300754
+One tap mobile
++16692545252,,1604494284#,,,,*300754# US (San Jose)
++16692161590,,1604494284#,,,,*300754# US (San Jose)
+
+Dial by your location
+        +1 669 254 5252 US (San Jose)
+        +1 669 216 1590 US (San Jose)
+        +1 551 285 1373 US
+        +1 646 828 7666 US (New York)
+        833 568 8864 US Toll-free
+Meeting ID: 160 449 4284
+Passcode: 300754
+Find your local number: https://gsa.zoomgov.com/u/acxBhtt2Q
+
+Join by SIP
+1604494284@sip.zoomgov.com
+
+Join by H.323
+161.199.138.10 (US West)
+161.199.136.10 (US East)
+Meeting ID: 160 449 4284
+Passcode: 300754
+
+
 **Closed Captioning**
 
 [DevOps Community homepage](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Community-of-Practice)
