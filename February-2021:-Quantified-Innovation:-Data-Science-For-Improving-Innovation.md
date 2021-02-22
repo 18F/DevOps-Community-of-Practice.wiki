@@ -49,5 +49,7 @@ Passcode: 300754
 
 **Closed Captioning**
 
+https://www.captionedtext.com/client/event.aspx?EventID=4718051&CustomerID=321
+
 [DevOps Community homepage](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Community-of-Practice)
 
