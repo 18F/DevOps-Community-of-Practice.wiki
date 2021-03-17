@@ -14,6 +14,7 @@ NASA’s DevSecOps capability enables us to develop and deploy applications and 
 
 **Join!**
 
+Link to be published prior to event...  
 
 
 **Closed Captioning**
