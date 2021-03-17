@@ -7,10 +7,10 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 **DevOps** is the practice of operations and development staff participating together in the entire service lifecycle operate rapidly changing resilient systems at scale.
 
 **Upcoming Meetings**
-* [23 February 2021: Quantified Innovation: Data Science For Improving Innovation](https://github.com/18F/DevOps-Community-of-Practice/wiki/February-2021:-Quantified-Innovation:-Data-Science-For-Improving-Innovation)
-* [March]
+* [23 March 2021: NASA’s DevSecOps Platform]()
 
 **Past Meetings**
+* [23 February 2021: Quantified Innovation: Data Science For Improving Innovation](https://github.com/18F/DevOps-Community-of-Practice/wiki/February-2021:-Quantified-Innovation:-Data-Science-For-Improving-Innovation)
 * [26 January 2021: Establishing the Agile DevSecOps Culture - An Agile approach](https://github.com/18F/DevOps-Community-of-Practice/wiki/January-2021:-Establishing-the-Agile-DevSecOps-Culture---An-Agile-approach)
 * [17 November 2020: Waldo Jaquith: Everything works better with DevOps](https://github.com/18F/DevOps-Community-of-Practice/wiki/Everything-Works-Better-with-DevOps)
 * [10 November 2020: Reinventing legacy](https://github.com/18F/DevOps-Community-of-Practice/wiki/Reinventing-Legacy)
