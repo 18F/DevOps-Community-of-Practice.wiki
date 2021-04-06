@@ -7,7 +7,7 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 **DevOps** is the practice of operations and development staff participating together in the entire service lifecycle operate rapidly changing resilient systems at scale.
 
 **Upcoming Meetings**
-* [April 2021](https://github.com/18F/DevOps-Community-of-Practice/wiki/April-2021:-NASA%E2%80%99s-DevSecOps-Platform)
+* [April 2021: NASA’s DevSecOps Platform](https://github.com/18F/DevOps-Community-of-Practice/wiki/April-2021:-NASA%E2%80%99s-DevSecOps-Platform)
 
 **Past Meetings**
 * [March 2021: NASA’s DevSecOps Platform](https://github.com/18F/DevOps-Community-of-Practice/wiki/March-2021:-NASA%E2%80%99s-DevSecOps-Platform)
