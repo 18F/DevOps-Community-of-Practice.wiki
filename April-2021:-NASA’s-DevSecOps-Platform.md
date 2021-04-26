@@ -46,7 +46,7 @@ Passcode: 300754
 
 **Closed Captioning**
 
-
+https://www.captionedtext.com/client/event.aspx?EventID=4777450&CustomerID=321
 
 
 
