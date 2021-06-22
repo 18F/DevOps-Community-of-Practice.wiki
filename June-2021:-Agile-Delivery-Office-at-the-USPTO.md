@@ -1,4 +1,4 @@
-**Tuesday, May 25, 2021 2:00 PM – 2:30 PM ET**
+**Tuesday, June 22nd, 2021 2:00 PM – 2:30 PM ET**
 
 **Agile Delivery Office at the US Patent and Trademark Office (USPTO)**
 
