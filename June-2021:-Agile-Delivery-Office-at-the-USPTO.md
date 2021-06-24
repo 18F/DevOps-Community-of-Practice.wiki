@@ -4,6 +4,8 @@
 
 The USPTO experience of using an innovative approach leveraging a product dojo and immersive learning to accelerate culture change in a federal space.
 
+[*Video of Event*](https://gsa-tts.slack.com/archives/C052M2K07/p1624388579002200?thread_ts=1624387991.002000&cid=C052M2K07)
+
 A Dojo is a place for learning and practicing new skills.  Traditionally associated with martial arts, the USPTO Dojo provides an immersive and experiential learning environment.  Teams bring their challenges to the Dojo and are coached to deliver their work with the new USPTO agile processes. The goal of the Dojo is to accelerate adoption of organizational agility needed to support USPTO strategic goals. In addition reinforcing a servant leadership culture, building team trust and communication, and improving problem solving and engagement is key.  The tools and knowledge gained in the Dojo support cohesive long standing teams with the tools, skills and culture needed to deliver value.
 
 **Speaker**
