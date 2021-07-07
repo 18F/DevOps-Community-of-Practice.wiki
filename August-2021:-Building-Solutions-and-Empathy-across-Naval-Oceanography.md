@@ -1,6 +1,6 @@
-**Tuesday, July 27th, 2021 2:00 PM – 2:30 PM ET**
+**Tuesday, August 24th, 2021 2:00 PM – 2:30 PM ET**
 
-**Building Solutions and Empathy at the Office of Naval Intelligence (ONI)**
+**Building Solutions and Empathy across Naval Oceanography**
 
 Using co-creation with Navy personnel to inspire solutions, prioritize development, and improve services.
 
