@@ -20,7 +20,7 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 * [November 2020: Waldo Jaquith: Everything works better with DevOps](https://github.com/18F/DevOps-Community-of-Practice/wiki/Everything-Works-Better-with-DevOps)
 * [November 2020: Reinventing legacy](https://github.com/18F/DevOps-Community-of-Practice/wiki/Reinventing-Legacy)
 * [October 2020: How the FEC uses cloud.gov for agility and scalability](https://github.com/18F/DevOps-Community-of-Practice/wiki/How-the-FEC-uses-cloud.gov-for-agility-and-scalability-(27OCT2020))
-* [September 2020: A fresh start with DevOps - Maybe](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/A-fresh-start-with-DevOps----Maybe)
+* [September 2020: A fresh start with DevOps - Maybe](https://github.com/18F/DevOps-Community-of-Practice/wiki/September-2021:-A-fresh-start-with-DevOps--Maybe)
 * [August 2020: The Continuous DevOps Dilemma with Andrew Clay Shafer](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/The-Continuous-DevOps-Dilemma-with-Andrew-Clay-Shafer)
 * [July 2020: USAF Platform One](https://github.com/18F/DevOps-Community-of-Practice/wiki/Platform-One)
 * [June 2020: Air Force COOL and 18F: Partnership and Flight Operations Software Agile Lessons Learned](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/Air-Force-COOL-and-18F:-Partnership-and-Flight-Operations-Software-Agile-Lessons-Learned)
