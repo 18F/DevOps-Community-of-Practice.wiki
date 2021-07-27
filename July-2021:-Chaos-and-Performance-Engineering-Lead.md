@@ -4,6 +4,8 @@
 
 Kessel Run is the first Software Development Unit to use Chaos Engineering.
 
+**[Video of event](https://gsa.enterprise.slack.com/files/U01HT0QNPSB/F029CMQQPMZ/devopscopjuly2021.mp4)**
+
 As the DoD moves to the cloud and builds complex distributed systems; it needs to make sure these systems are resilient to failure. Kessel Run is the first Software Development Unit to use Chaos Engineering to strengthen its applications. We will discuss our journey into Chaos Engineering and how it allows us to deliver combat capability that can sense and respond to conflict in any domain, any time, anywhere.
 
 **Speakers**
