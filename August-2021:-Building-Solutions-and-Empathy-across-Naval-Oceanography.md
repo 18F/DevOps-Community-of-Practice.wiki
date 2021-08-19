@@ -18,6 +18,33 @@ Jack graduated from the Pennsylvania State University with a B.S. in Mechanical 
 
 **Join!**
 
+https://gsa.zoomgov.com/j/1606276329?pwd=VWhNUGdrL0dhblVFNk91Y0RzRlUydz09
+
+Meeting ID: 160 627 6329
+Passcode: 370032
+One tap mobile
++16692545252,,1606276329#,,,,*370032# US (San Jose)
++16468287666,,1606276329#,,,,*370032# US (New York)
+
+Dial by your location
+        +1 669 254 5252 US (San Jose)
+        +1 646 828 7666 US (New York)
+        +1 669 216 1590 US (San Jose)
+        +1 551 285 1373 US
+        833 568 8864 US Toll-free
+Meeting ID: 160 627 6329
+Passcode: 370032
+Find your local number: https://gsa.zoomgov.com/u/abm7mfA8bi
+
+Join by SIP
+1606276329@sip.zoomgov.com
+
+Join by H.323
+161.199.138.10 (US West)
+161.199.136.10 (US East)
+Meeting ID: 160 627 6329
+Passcode: 370032
+
 
 
 **Closed Captioning**
