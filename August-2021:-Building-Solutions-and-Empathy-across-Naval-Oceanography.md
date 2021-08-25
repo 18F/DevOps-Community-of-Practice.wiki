@@ -4,6 +4,8 @@
 
 Using co-creation with Navy personnel to inspire solutions, prioritize development, and improve services.
 
+**[Video of event](https://gsa-tts.slack.com/archives/C052M2K07/p1629832767000800)**
+
 The Navy’s TANG Program has always believed in radical partnership to solve gnarly challenges with the DoD and uses a suite of Human-Centered Design and rapid prototyping approaches to bring the voice of our uniformed and government service partners to the design and development table. In January 2021, the TANG Program executed an all-remote co-creation event that teamed up government personnel with UI/UX Developers to kick off 3 months of prototyping. Our challenge was to improve the tools and processes to empower teams to “streamline routine operations so they can better swarm complex missions.” Further, we will discuss how giving government personnel the tools and support to wireframe their solutions and share solutions directly with decision makers built deep empathy and better understanding of the community needs and enabled those leaders to groom the development backlog. Our project was for the US Navy Commander, Naval Meteorology and Oceanography Command which is responsible for delivering weather and environmental forecasts and visualizations to support the decision making of Navy, Coast Guard, and civilian sailors and scientists.
 
 **Speakers**
