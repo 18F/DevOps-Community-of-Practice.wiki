@@ -7,9 +7,10 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 **DevOps** is the practice of operations and development staff participating together in the entire service lifecycle operate rapidly changing resilient systems at scale.
 
 **Upcoming Meetings**
-* [September 2021: What The Office Can Teach Us About DevOps](https://github.com/18F/DevOps-Community-of-Practice/wiki/September-2021:-What-The-Office-Can-Teach-Us-About-DevOps)
+
 
 **Past Meetings**
+* [September 2021: What The Office Can Teach Us About DevOps](https://github.com/18F/DevOps-Community-of-Practice/wiki/September-2021:-What-The-Office-Can-Teach-Us-About-DevOps)
 * [August 2021: Building Solutions and Empathy across Naval Oceanography](https://github.com/18F/DevOps-Community-of-Practice/wiki/August-2021:-Building-Solutions-and-Empathy-across-Naval-Oceanography)
 * [July 2021: Chaos and Performance Engineering Lead](https://github.com/18F/DevOps-Community-of-Practice/wiki/July-2021:-Chaos-and-Performance-Engineering-Lead)
 * [June 2021: Agile Delivery Office at the USPTO](https://github.com/18F/DevOps-Community-of-Practice/wiki/June-2021:-Agile-Delivery-Office-at-the-USPTO)
