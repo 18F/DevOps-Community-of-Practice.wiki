@@ -4,6 +4,8 @@
 
 This lighthearted talk will highlight the unconventional practices that were used to create the tv show The Office and contrast them to the DevOps movement
 
+**Video of DevOps Event(https://gsa-tts.slack.com/archives/C052M2K07/p1632922055003800)**
+
 The modern day DevOps movement centers on building a culture of dynamic learning as the hallmark of successful companies in the 21st century. While those of us in technology are constantly learning from each other (The DevOps Handbook), many DevOps practices originated in manufacturing (Theory of Constraints, Toyota Kata, and W. Edwards Demming). However, we are also constantly learning from other industries as well such as Health Care (The High Velocity Edge), military (Shattered Sword), and Regulation (The Safety Anarchist). This lighthearted non-tech talk will take a serious look at the seemingly unconventional methods behind the scenes of the tv show The Office and compare/contrast them to DevOps practices we used in tech. Practices such as making work visible, cross functional teams, inclusion, elevating voices, and experimenting with new ideas will all be analyzed. While this talk is meant to be funny and lighthearted, it’s a serious analysis of how DevOps practices helped make the tv show one of the best of all time. You do not need to know anything about DevOps or technology to attend this talk.
 
 **Speakers**
