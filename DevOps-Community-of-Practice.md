@@ -53,7 +53,7 @@ As the U.S. government procures cloud capabilities, there is an opportunity to r
 
 Community Co-Manager **Brian Fox** is currently a strategist with 18F. Prior to working as a member of the 18F Strategy team, he led systems development at USGS’s National Geospatial Technical Operations Center (NGTOC) where he oversaw development activity in support of The National Map. Brian has also supported the National Geospatial-Intelligence Agency in a variety of roles, including joint military assignments in the United States and overseas.
 
-Community Co-Manager **Peter Burkholder** is a consulting engineer with 18F, where he’s also supported cloud.gov. Before 18F, Peter worked with Chef Software’s enterprise customers to guide them on adoption of DevOps practices and infras tructure-as-code, and has held operations roles with health technology companies, National Institutes of Health (NIH), National Center for Atmospheric Research (NCAR), and AARP. He’s also an organizer of the DevOpsDC MeetUp and the annual DevOpsDaysDC conference.
+Community Co-Manager **Ken Kato** is a Presidential Innovation Fellow (PIF). He is an entrepreneur, platform/cloud architect, change agent, and innovator; with a wide range of experience across highly regulated industries from finance, to healthcare, to defense. Most recently as a founding member of Kessel Run, Ken disrupted USAF’s technology. Working alongside industry innovators Pivotal to provide a cloud platform and help begin their cloud native journey.  More on [Ken here](https://presidentialinnovationfellows.gov/fellows/ken-kato/).
 
 Community Conduct
 When participating in this Community, please respect your peers, use plain language, be patient, practice constructive criticism, and stay organized. 
