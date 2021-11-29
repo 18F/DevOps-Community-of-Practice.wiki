@@ -30,7 +30,7 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 * [April 2020: The Hero’s Journey for Re Skilling Talent (And Other Digital Adventures)](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/The-Hero%E2%80%99s-Journey-for-Re-Skilling-Talent-(And-Other-Digital-Adventures))
 
 **Recurring DevOps Tech Syncs**
-* We'll host recurring Tech Syncs on the first and third Tuesday of every month. These events will allow technologists in goverment an opportunity to hear from vendors in an open and transparent environment.  [Details here]()! 
+* We'll host recurring Tech Syncs on the first and third Tuesday of every month. These events will allow technologists in government an opportunity to hear from vendors in an open and transparent environment.  [Details here](https://github.com/18F/DevOps-Community-of-Practice/wiki/DevOps-Tech-Sync)! 
 
 **Join**
 
