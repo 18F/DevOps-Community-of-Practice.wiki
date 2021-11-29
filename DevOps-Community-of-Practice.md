@@ -29,6 +29,9 @@ Government agencies are investing in cloud capabilities and are seeking to work 
 * [May 2020: DEVOPS Lessons Learned from the Air Force’s Early Cloud Journey](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Lessons-Learned-from-the-Air-Force%E2%80%99s-Early-Cloud-Journey)
 * [April 2020: The Hero’s Journey for Re Skilling Talent (And Other Digital Adventures)](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/The-Hero%E2%80%99s-Journey-for-Re-Skilling-Talent-(And-Other-Digital-Adventures))
 
+**Recurring DevOps Tech Syncs**
+* We'll host recurring Tech Syncs on the first and third Tuesday of every month. These events will allow technologists in goverment an opportunity to hear from vendors in an open and transparent environment.  [Details here]()! 
+
 **Join**
 
 Please join us on the DevOps public slack channel (#devops-public).  You can join here: https://chat.18f.gov/
