@@ -9,7 +9,12 @@ Also, vendors can indicate their interest in demonstrating their products to thi
 
 **Future events**
 
-**Past events**
- 
+* 
 
+**Past events**
+
+* More to come! 
+
+
+[DevOps Community homepage](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Community-of-Practice)
 
