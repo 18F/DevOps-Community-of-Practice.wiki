@@ -3,13 +3,13 @@
 We will be hosting recurring Tech Syncs which will allow technologists in government to learn about IT capabilities available from industry in an open and transparent forum. The community has expressed interest in hearing from vendors about the tools that are available to facilitate agile practices, migration of data and services to the cloud, and the use of DevOps methods. We believe that having the demos provided openly increases transparency, exposing the realm of what is technically possible to federal agencies and their technical leadership and staff.
 
 As a community of practice, we are not advocating for any one vendor or product, but rather providing a platform for vendors to openly demo their capabilities, and giving Federal participants an opportunity to keep up to date on tools available from industry. In essence, this recurring event will provide a continuous "market research" capability. Having government staff hear about all of the potential tools and their benefits in the same space ensures they know what’s possible, and it is done in an equitable manner for all involved.
-The DevOps co-leads will coordinate the events, but are interested in hearing from government technologists on what they would like to see demonstrated!  If you are in the federal government and would like to see a particular product demonstrated in the DevOps COP Tech Sync, please reach out to the co-leads [Ken Kato](ken.kato@pif.gov) or [Brian Fox](brian.fox@gsa.gov) to arrange it.  
+The DevOps co-leads will coordinate the events, but are interested in hearing from government technologists on what they would like to see demonstrated!  If you are in the federal government and would like to see a particular product demonstrated in the DevOps COP Tech Sync, please reach out to the co-leads Ken Kato (ken.kato@pif.gov) or Brian Fox (brian.fox@gsa.gov) to arrange it.  
 
 Also, vendors can indicate their interest in demonstrating their products to this federal community of practice by filling out this form (link to google form imbedded).  The DevOps COP co-leads will coordinate with industry vendors to arrange their demonstration.  
 
-Future events
+**Future events**
 
-Past events
+**Past events**
  
 
 
