@@ -18,3 +18,7 @@
 * [June 2020: Air Force COOL and 18F: Partnership and Flight Operations Software Agile Lessons Learned](https://github.com/18F/DevOps-Community-of-Practice/wiki/June-2020:-Air-Force-COOL-and-18F:-Partnership-and-Flight-Operations-Software-Agile-Lessons-Learned)
 * [May 2020: DEVOPS Lessons Learned from the Air Force’s Early Cloud Journey](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Lessons-Learned-from-the-Air-Force%E2%80%99s-Early-Cloud-Journey)
 * [April 2020: The Hero’s Journey for Re Skilling Talent (And Other Digital Adventures)](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/The-Hero%E2%80%99s-Journey-for-Re-Skilling-Talent-(And-Other-Digital-Adventures))
+
+
+
+[DevOps Community homepage](https://github.com/brianrfox/DevOps-Community-of-Practice/wiki/DevOps-Community-of-Practice)
