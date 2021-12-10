@@ -10,7 +10,7 @@ Also, vendors can indicate their interest in demonstrating their products to thi
 **Future events**
 
 * [January 2022: Prisma Cloud 3.0](https://github.com/18F/DevOps-Community-of-Practice/wiki/January-2022:-DevOps-Tech-Sync:-Prisma-Cloud-3.0)
-* [February 2022: Elastic]()
+* [February 2022: Elastic](https://github.com/18F/DevOps-Community-of-Practice/wiki/February-2022:-DevOps-Tech-Sync:-Elastic)
 * [February 2022: Anchore]()
 * [March 2022: unannounced]()
 * [April 2022: Elastic]()
