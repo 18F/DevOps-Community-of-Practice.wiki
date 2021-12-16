@@ -8,7 +8,7 @@ With the proliferation of software supply chain attacks, security teams are unde
 
 **Speaker**
 
-** Sal Kimmich**, Developer Advocate
+** Sal Kimmich** , Developer Advocate
 
 **Join!**
 
