@@ -1,4 +1,4 @@
-**Tuesday, March 1st, 2022 2:00 PM – 2:30 PM ET**
+**Tuesday, March 29th, 2022 2:00 PM – 2:30 PM ET**
 
 **Welcome to the DevOps Platform Era**
 
